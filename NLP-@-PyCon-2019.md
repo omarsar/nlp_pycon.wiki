@@ -28,13 +28,24 @@ Nowadays, it is just not enough to arbitrarily train a model and deploy it for p
   - PyTorch 4.0 or above
 - I am not sure if computers will be made available during the tutorial, I strongly suggest to bring your own laptops 💻.
 
-## **Tentative Schedule**
+## **Other Instructions**
 
-TBA
+- Please confirm your attendance here: https://forms.gle/52qeZzMTKczoP9pQ7
 
-## **Slides**
+- Ask your questions live [here](www.slido.com). Code: #W293
 
-TBA
+- Slides [here](https://docs.google.com/presentation/d/13Unlh1JT_5En_0_9CCtSlXrCbctCPcIZYF3UI8q1yME/edit?usp=sharing).
+
+- You will need to download this [folder](https://drive.google.com/drive/folders/1aW7aN0kZ-ZBbOv4CWI3HjQ14nbnZ2Rre?usp=sharing) into your Google Drive and store under folder “pycon2019”.
+
+- Schedule (exercises should be completed after each part):
+  - Slide Session & Setting up: 1:20 to 1:40 (20 minutes)
+  - Part 1: 1:40 2:00 (20 minutes)
+  - Part 2: 2:00 2:20 (20 minutes)
+  - Part 3: 2:20 to 2:50 (30 minutes)
+  - Short Break (Meet others): 2:50 to 3:10 (20 minutes)
+  - Part 4: 3:00 to 4:00 (60 minutes, includes group presentation)
+  - Part 5: 4:00 to 4:20 (20 minutes)
 
 ---
 If you have further questions or concerns regarding the tutorial, please send them directly to ellfae@gmail.com with the message title "NLP @ PyCon". I am excited to meet you all in Cleveland very soon! 🤗 
