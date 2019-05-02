@@ -45,7 +45,7 @@ Nowadays, it is just not enough to arbitrarily train a model and deploy it for p
   - Part 3: 2:20 to 2:50 (30 minutes)
   - Short Break (Meet others): 2:50 to 3:10 (20 minutes)
   - Part 4: 3:10 to 4:10 (60 minutes, includes group presentation)
-  - Part 5 (Optional): 4:10 to 4:20 (20 minutes)
+  - Part 5 (Optional): 4:10 to 4:20 (10 minutes)
 
 ---
 If you have further questions or concerns regarding the tutorial, please send them directly to ellfae@gmail.com with the message title "NLP @ PyCon". I am excited to meet you all in Cleveland very soon! 🤗 
